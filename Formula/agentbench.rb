@@ -37,6 +37,6 @@ class Agentbench < Formula
     assert_match "agentbench", shell_output("#{bin}/agentbench --version")
     output = shell_output("#{bin}/agentbench --home #{testpath} list --json")
     assert_match "t26-stream", output
-    assert_match "rich", shell_output("#{bin}/agentbench --plain list")
+    system libexec/"bin/python", "-c", "import rich, agentbench"
   end
 end
