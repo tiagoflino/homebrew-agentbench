@@ -3,8 +3,8 @@ class Agentbench < Formula
 
   desc "Agentic coding benchmark for local and cloud models"
   homepage "https://github.com/tiagoflino/agentbench"
-  url "https://files.pythonhosted.org/packages/a8/6b/4a42a7a581aec080b375af12454b49b8fb31b39237459856d07d2289d246/agentbench_ai-0.1.0.tar.gz"
-  sha256 "e0f612a1b83b739eb0fa4dd8ab799e32c30a91a5455443e84b4b60c47a8867e0"
+  url "https://files.pythonhosted.org/packages/2f/57/36e655a427e4fc17362b129c3774d5f30f0a2fc21e1424a36de2e1dd7599/agentbench_ai-0.1.1.tar.gz"
+  sha256 "a66bd3ef5a32e996d0eafd3382bf6f283d730d6ed86149929ded06f0576b3625"
   license "MIT"
 
   depends_on "python@3.12"
